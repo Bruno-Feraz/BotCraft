@@ -1,0 +1,20 @@
+{
+  "name": "botcraft",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "postinstall": "mkdir -p public/pyodide && cp node_modules/pyodide/pyodide.asm.wasm node_modules/pyodide/pyodide.asm.mjs node_modules/pyodide/python_stdlib.zip node_modules/pyodide/pyodide-lock.json node_modules/pyodide/pyodide.mjs public/pyodide/"
+  },
+  "dependencies": {
+    "pixi.js": "^8.19.0",
+    "pyodide": "^314.0.3"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}

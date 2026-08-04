@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Editor / OS
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Pyodide (generato da postinstall)
+public/pyodide/
+
+# Sorgenti GUI duplicate (usa public/assets)
+assets/
