@@ -25,8 +25,8 @@ export interface UnitAtlas {
 const cache = new Map<UnitKind, UnitAtlas>();
 
 const SHEET_URL: Record<UnitKind, string> = {
-  drone: '/assets/drone_spritesheet.png',
-  rover: '/assets/rover_spritesheet.png',
+  drone: `${import.meta.env.BASE_URL}assets/drone_spritesheet.png`,
+  rover: `${import.meta.env.BASE_URL}assets/rover_spritesheet.png`,
 };
 
 export async function loadUnitAtlas(kind: UnitKind): Promise<UnitAtlas> {
