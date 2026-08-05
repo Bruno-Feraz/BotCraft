@@ -4,7 +4,6 @@
 
 Gioco di strategia/programmazione isometrico 2D: seleziona robottini, scrivi sequenze di comandi, ottimizza farming e difesa.
 
-Vedi [PRD.md](./PRD.md) per requisiti e roadmap.
 
 ## Avvio
 
