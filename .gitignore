@@ -17,5 +17,5 @@ npm-debug.log*
 # Pyodide (generato da postinstall)
 public/pyodide/
 
-# Sorgenti GUI duplicate (usa public/assets)
-assets/
+# Sorgenti GUI duplicate (cartella root, non public/assets)
+/assets/
