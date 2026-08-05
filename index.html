@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>BotCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Teko:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/BotCraft/assets/index-Cg-SW8vn.js"></script>
+    <link rel="stylesheet" crossorigin href="/BotCraft/assets/index-B_aHeJW3.css">
+  </head>
+  <body>
+    <div id="app" class="hidden">
+      <header id="hud-top">
+        <div class="hud-left">
+          <button id="btn-back-menu" class="back-btn">⬅ Menu</button>
+          <div class="brand">BotCraft</div>
+        </div>
+        <div class="hud-stats">
+          <span id="bolt-display">⚡ 0 pt</span>
+          <span id="python-status">Python: caricamento…</span>
+          <span id="level-display">Livello</span>
+        </div>
+        <div class="hud-actions">
+          <button id="btn-market" type="button" class="hud-action">Mercato</button>
+          <button id="btn-info" type="button" class="hud-action">Info</button>
+        </div>
+      </header>
+
+      <main id="game-area">
+        <canvas id="game-canvas"></canvas>
+        <p id="action-toast" class="action-toast hidden"></p>
+
+        <aside id="robot-panel" class="robot-popup hidden">
+          <header id="robot-popup-drag" class="robot-popup-drag">
+            <div class="robot-popup-titles">
+              <h2 id="robot-name">Robot</h2>
+              <p id="robot-stats"></p>
+            </div>
+            <button id="btn-close-robot" type="button" class="robot-popup-close" title="Chiudi">✕</button>
+          </header>
+
+          <label class="editor-label" for="python-editor">Script Python</label>
+          <textarea
+            id="python-editor"
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="off"
+          ></textarea>
+
+          <div class="editor-actions">
+            <button id="btn-compile" type="button">⚙ Compila</button>
+            <button id="btn-clear-queue" type="button" class="danger">✕ Svuota coda</button>
+          </div>
+          <p id="compile-error" class="hidden"></p>
+
+          <p class="section-label">Coda compilata</p>
+          <div id="command-queue"></div>
+
+          <details class="api-help">
+            <summary>API disponibili</summary>
+            <pre>avanti() / move_forward()
+gira_sinistra() / turn_left()
+gira_destra() / turn_right()
+attendi() / wait()
+pianta() / plant()
+raccogli() / harvest()
+# plant() usa il seme selezionato
+# harvest() solo se cresciuto</pre>
+          </details>
+        </aside>
+      </main>
+
+      <aside id="farm-panel">
+        <p class="section-label">Seme attivo</p>
+        <div id="seed-selector" class="seed-selector"></div>
+        <p id="seed-hint" class="seed-hint"></p>
+      </aside>
+
+      <footer id="hud-bottom">
+        <button id="btn-play">▶ Play</button>
+        <button id="btn-pause">⏸ Pause</button>
+        <button id="btn-reset">↺ Reset</button>
+        <p id="hint">Apri Mercato · compra rover/semi · programma · Play</p>
+      </footer>
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay hidden">
+      <div class="modal-panel" id="modal-panel">
+        <header class="modal-header">
+          <h2 id="modal-title">Info</h2>
+          <button id="modal-close" type="button" class="modal-close">✕</button>
+        </header>
+        <div id="modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+  </body>
+</html>
